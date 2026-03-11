@@ -1,0 +1,48 @@
+ody{
+margin:0;
+font-family:Arial;
+background:#d0d8de;
+}
+
+.navbar{
+width:90%;
+margin:40px auto;
+
+background:#1f2227;
+color:white;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:15px 40px;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+.menu{
+list-style:none;
+display:flex;
+gap:30px;
+margin:0;
+padding:0;
+align-items:center;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:16px;
+}
+
+.contact{
+background:#00bcd4;
+border:none;
+padding:8px 18px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+}
+
+.logo{
+font-weight:bold;
+}

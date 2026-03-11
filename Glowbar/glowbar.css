@@ -1,0 +1,44 @@
+body{
+  background:#cfd8dc;
+  margin:0;
+  font-family:Arial;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#1f1f24;
+  padding:15px 60px;
+  color:white;
+  box-shadow:0 5px 10px rgba(0,0,0,0.4);
+}
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:30px;
+  align-items:center;
+}
+
+.menu li{
+  cursor:pointer;
+}
+
+.menu li:hover{
+  color:#00bcd4;
+}
+
+.contact{
+  background:#00bcd4;
+  border:none;
+  padding:8px 18px;
+  border-radius:20px;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact:hover{
+  box-shadow:0 0 10px #00bcd4;
+}
